@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Atithi Kanojiya 👋
 
-<!--
-**Atithi-kanojiya/Atithi-kanojiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a postgraduate computer applications student passionate about programming, software development, problem-solving, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+
+- 🎓 Pursuing Master of Computer Applications (MCA).
+- 💻 Interested in Python, C++, and software development.
+- 🧠 Learning Data Structures and Algorithms.
+- 🚀 Building practical academic and personal software projects.
+- 📚 Continuously improving my technical and problem-solving skills.
+
+### 🛠️ Technical Skills
+
+- **Programming Languages:** Python, C++
+- **Core Concepts:** Data Structures, Algorithms, Object-Oriented Programming
+- **Tools:** Git, GitHub, Visual Studio Code
+- **Areas of Interest:** Software Development, Problem Solving, Application Development
+
+### 📌 Featured Projects
+
+- **Personal Expense Tracker** – A Python-based application for managing expenses, budgets, income, and financial reports.
+- **Public Transport Route & Passenger Management System** – A C++ project exploring graph algorithms, BFS, DFS, queues, and passenger management.
+- **Insurance Policy Manager** – An Android application for managing insurance policies and related documents.
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/Atithi-kanojiya
+- Email: 893kanojiyatithi.2523@gmail.com
+
+---
+
+⭐ Always learning, building, and growing as a developer.
